@@ -240,11 +240,6 @@ Di production, pastikan cron:
 
 ---
 
-## Dokumentasi
-
-- **[AGENTS.md](AGENTS.md)** — arsitektur, konvensi, guard lokal/produksi, command, dan rujukan utama kontribusi
-- **[OPENCODE_SETUP.md](OPENCODE_SETUP.md)** — setup OpenCode CLI: MCP, agents, skills, LSP
-
 ## Konvensi Ringkas
 
 - **Controller** orchestrate, business logic ke `app/Services/`
