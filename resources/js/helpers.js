@@ -118,8 +118,8 @@ export function getKuadranBadgeClass(k) {
         1: 'bg-red-100 text-red-700',
         2: 'bg-blue-100 text-blue-700',
         3: 'bg-yellow-100 text-yellow-700',
-        4: 'bg-gray-100 text-gray-600',
-    }[k] || 'bg-gray-50 text-gray-400';
+        4: 'bg-slate-100 text-slate-600',
+    }[k] || 'bg-slate-50 text-slate-400';
 }
 
 /**
@@ -130,8 +130,8 @@ export function getKuadranDotClass(k) {
         1: 'bg-red-500',
         2: 'bg-blue-500',
         3: 'bg-yellow-500',
-        4: 'bg-gray-400',
-    }[k] || 'bg-gray-300';
+        4: 'bg-slate-400',
+    }[k] || 'bg-slate-300';
 }
 
 /**

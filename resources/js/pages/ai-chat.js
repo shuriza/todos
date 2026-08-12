@@ -167,7 +167,7 @@ window.chatBot = function () {
                 .replace(/^# (.*$)/gim, '<h1 class="text-xl font-bold mt-2 mb-1">$1</h1>')
                 .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                 .replace(/\*(.*?)\*/g, '<em>$1</em>')
-                .replace(/`(.*?)`/g, '<code class="bg-gray-100 text-indigo-700 px-1 rounded text-xs">$1</code>')
+                .replace(/`(.*?)`/g, '<code class="bg-slate-100 text-indigo-700 px-1 rounded text-xs">$1</code>')
                 .replace(/^\s*-\s+(.*$)/gim, '<li class="ml-5 list-disc">$1</li>');
                 
             // Convert newlines to breaks, but minimize double breaks for lists

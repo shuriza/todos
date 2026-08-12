@@ -20,6 +20,83 @@
 .sortable-drag {
     opacity: 0.9;
     background-color: #ffffff;
-    border-radius: 0.5rem;
+    border-radius: 0.75rem;
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+@layer base {
+    html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+
+    body {
+        @apply bg-slate-50 text-slate-900;
+    }
+
+    ::selection {
+        @apply bg-indigo-100 text-indigo-900;
+    }
+
+    /* Scrollbar tipis yang halus */
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: theme('colors.slate.300') transparent;
+    }
+    *::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    *::-webkit-scrollbar-thumb {
+        @apply rounded-full bg-slate-300;
+    }
+    *::-webkit-scrollbar-thumb:hover {
+        @apply bg-slate-400;
+    }
+}
+
+@layer components {
+    /* ===== Surface / Card ===== */
+    .card {
+        @apply bg-white rounded-2xl border border-slate-200/70 shadow-card;
+    }
+
+    /* ===== Buttons ===== */
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/40 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none;
+    }
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/40 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none bg-indigo-600 text-white shadow-sm shadow-indigo-600/25 hover:bg-indigo-700 hover:shadow-md hover:shadow-indigo-600/30 active:scale-[.98];
+    }
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/40 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:cursor-not-allowed bg-white text-slate-700 border border-slate-200 shadow-soft hover:bg-slate-50 hover:text-slate-900 active:scale-[.98];
+    }
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500/40 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:cursor-not-allowed bg-red-600 text-white shadow-sm shadow-red-600/25 hover:bg-red-700 active:scale-[.98];
+    }
+    .btn-ghost {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/40 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:cursor-not-allowed text-slate-600 hover:bg-slate-100 hover:text-slate-900;
+    }
+
+    /* ===== Inputs ===== */
+    .input {
+        @apply w-full rounded-xl border-slate-300 text-sm shadow-sm placeholder:text-slate-400 focus:border-indigo-500 focus:ring-indigo-500 transition;
+    }
+    .select {
+        @apply w-full rounded-xl border-slate-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500 transition;
+    }
+
+    /* ===== Badge ===== */
+    .badge {
+        @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium;
+    }
+
+    /* ===== Page heading ===== */
+    .page-title {
+        @apply text-xl font-bold tracking-tight text-slate-900;
+    }
+    .page-subtitle {
+        @apply text-sm text-slate-500;
+    }
 }

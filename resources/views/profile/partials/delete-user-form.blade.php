@@ -1,7 +1,7 @@
 <section class="space-y-6">
     <header>
-        <h2 class="text-lg font-medium text-gray-900">Hapus Akun</h2>
-        <p class="mt-1 text-sm text-gray-600">
+        <h2 class="text-lg font-medium text-slate-900">Hapus Akun</h2>
+        <p class="mt-1 text-sm text-slate-600">
             Setelah akun dihapus, semua data akan dihapus secara permanen. Pastikan kamu sudah mengunduh data yang diperlukan sebelum menghapus akun.
         </p>
     </header>
@@ -16,9 +16,9 @@
             @csrf
             @method('delete')
 
-            <h2 class="text-lg font-medium text-gray-900">Yakin ingin menghapus akun?</h2>
+            <h2 class="text-lg font-medium text-slate-900">Yakin ingin menghapus akun?</h2>
 
-            <p class="mt-1 text-sm text-gray-600">
+            <p class="mt-1 text-sm text-slate-600">
                 Setelah akun dihapus, semua data akan dihapus secara permanen.
                 Ketik alamat email kamu (<strong>{{ Auth::user()->email }}</strong>) untuk mengonfirmasi.
             </p>

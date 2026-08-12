@@ -359,12 +359,12 @@ window.todoPageApp = function (config = {}) {
             if (checkbox) {
                 if (isCompleted) {
                     checkbox.className = checkbox.className
-                        .replace('border-gray-300 hover:border-green-400', '')
+                        .replace('border-slate-300 hover:border-green-400', '')
                         + ' bg-green-500 border-green-500';
                     checkbox.innerHTML = `<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>`;
                 } else {
                     checkbox.className = checkbox.className
-                        .replace('bg-green-500 border-green-500', 'border-gray-300 hover:border-green-400');
+                        .replace('bg-green-500 border-green-500', 'border-slate-300 hover:border-green-400');
                     checkbox.innerHTML = '';
                 }
             }
@@ -373,19 +373,19 @@ window.todoPageApp = function (config = {}) {
             const title = row.querySelector('p.font-medium');
             if (title) {
                 if (isCompleted) {
-                    title.classList.add('text-gray-400', 'line-through');
-                    title.classList.remove('text-gray-900');
+                    title.classList.add('text-slate-400', 'line-through');
+                    title.classList.remove('text-slate-900');
                 } else {
-                    title.classList.remove('text-gray-400', 'line-through');
-                    title.classList.add('text-gray-900');
+                    title.classList.remove('text-slate-400', 'line-through');
+                    title.classList.add('text-slate-900');
                 }
             }
 
             // Row background
             if (isCompleted) {
-                row.classList.add('bg-gray-50/50');
+                row.classList.add('bg-slate-50/50');
             } else {
-                row.classList.remove('bg-gray-50/50');
+                row.classList.remove('bg-slate-50/50');
             }
         },
 

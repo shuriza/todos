@@ -200,7 +200,7 @@ window.reportApp = function () {
                 { label: 'Q1 Lakukan Sekarang', value: k.q1 || 0, color: 'bg-red-500' },
                 { label: 'Q2 Jadwalkan', value: k.q2 || 0, color: 'bg-blue-500' },
                 { label: 'Q3 Delegasikan', value: k.q3 || 0, color: 'bg-yellow-500' },
-                { label: 'Q4 Eliminasi', value: k.q4 || 0, color: 'bg-gray-500' },
+                { label: 'Q4 Eliminasi', value: k.q4 || 0, color: 'bg-slate-500' },
             ];
             const total = items.reduce((sum, item) => sum + item.value, 0);
             return items.map(item => ({
