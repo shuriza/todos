@@ -2,9 +2,9 @@
 
 Aplikasi web manajemen tugas untuk mahasiswa D3 Manajemen Informatika PSDKU Polinema Kediri. Mengintegrasikan Google Classroom, Telegram Bot, Google Gemini AI, dengan klasifikasi prioritas otomatis menggunakan Matriks Eisenhower.
 
-## Arsitektur Aplikasi
+## Tampilan Aplikasi
 
-![Diagram arsitektur Todo AI dan integrasinya](docs/architecture.svg)
+![Dashboard Todo AI: ringkasan tugas dan empat kuadran Matriks Eisenhower](docs/dashboard.png)
 
 ## Stack
 
