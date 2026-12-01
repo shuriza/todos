@@ -4,6 +4,10 @@ Aplikasi web manajemen tugas untuk mahasiswa D3 Manajemen Informatika PSDKU Poli
 
 Production: https://todosxai.ninja/
 
+## Arsitektur Aplikasi
+
+![Diagram arsitektur Todo AI dan integrasinya](docs/architecture.svg)
+
 ## Stack
 
 - **Backend**: Laravel 12, PHP 8.2+
